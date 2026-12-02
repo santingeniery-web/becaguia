@@ -1,0 +1,90 @@
+[
+  {
+    "id": "universidades-publicas",
+    "nombre": "Admisión a universidades públicas",
+    "entidad": "Universidades públicas de Lima (UNMSM, UNI, UNALM, UNFV, UNTELS, entre otras)",
+    "tipo": "universidad-publica",
+    "estado": "recurrente",
+    "resumen": "En las universidades públicas la enseñanza de pregrado es gratuita para estudiantes regulares; solo se pagan derechos como la inscripción al examen de admisión o trámites. Cada universidad publica sus propios procesos y fechas.",
+    "requisitos": ["Haber concluido la secundaria (o cursar 5.° en procesos para escolares, si la universidad lo permite).", "Aprobar el examen o la modalidad de admisión de la universidad."],
+    "fechas": "Las fija cada universidad en su portal de admisión.",
+    "url": "https://www.sunedu.gob.pe/",
+    "verificado": "2026-12-01",
+    "nota": "Consulta el directorio de BecaGuía para el portal de admisión de cada universidad."
+  },
+  {
+    "id": "pao-pronabec",
+    "nombre": "Prepárate – recursos gratuitos de Pronabec",
+    "entidad": "Pronabec",
+    "tipo": "preparacion",
+    "estado": "permanente",
+    "resumen": "Exámenes de convocatorias anteriores (2023, 2024 y 2025), módulos de razonamiento verbal y matemático, simulacro web y app Android. El módulo de Ciencia y Tecnología no forma parte del ENP.",
+    "requisitos": ["Acceso libre desde el portal de Pronabec."],
+    "fechas": null,
+    "url": "https://www.pronabec.gob.pe/preparate/",
+    "verificado": "2026-12-01",
+    "nota": "Los inscritos con Registro Completo en Beca 18-2027 acceden además a la Plataforma de Apoyo y Orientación (PAO) hasta el cierre del 2.º momento."
+  },
+  {
+    "id": "beca-permanencia",
+    "nombre": "Beca Permanencia",
+    "entidad": "Pronabec",
+    "tipo": "beca",
+    "estado": "cerrada",
+    "resumen": "Beca para estudiantes de universidades públicas que ya cursan del 2.º ciclo en adelante, en situación de pobreza o pobreza extrema. Cubría alimentación, movilidad local, útiles y acompañamiento.",
+    "requisitos": ["Convocatoria 2025: pobreza o pobreza extrema (SISFOH), medio superior, matrícula vigente y sin título universitario."],
+    "fechas": "Última convocatoria encontrada: 2025. No se encontró convocatoria 2026.",
+    "url": "https://www.pronabec.gob.pe/beca-permanencia/",
+    "verificado": "2026-12-01"
+  },
+  {
+    "id": "credito-talento",
+    "nombre": "Crédito Talento",
+    "entidad": "Pronabec",
+    "tipo": "credito",
+    "estado": "cerrada",
+    "resumen": "Crédito educativo (préstamo que se devuelve) para no seleccionados de Beca 18-2025 en pobreza o pobreza extrema y tercio superior. Tasa compensatoria anual de 4,04 % más desgravamen; plazo máximo de 10 años; requiere cotitular.",
+    "requisitos": ["Edición 2025: no seleccionado de Beca 18-2025, pobreza o pobreza extrema, tercio superior, IES elegible y cotitular."],
+    "fechas": "Concluido. No se encontró una edición vinculada a Beca 18-2027.",
+    "url": "https://www.pronabec.gob.pe/credito-talento/",
+    "verificado": "2026-12-01",
+    "nota": "Es un crédito, no una beca: se devuelve con intereses."
+  },
+  {
+    "id": "concursos-pronabec",
+    "nombre": "Listado de concursos, becas y créditos de Pronabec",
+    "entidad": "Pronabec",
+    "tipo": "beca",
+    "estado": "permanente",
+    "resumen": "Página oficial donde Pronabec indica qué concursos están en proceso y cuáles concluyeron. Revísala periódicamente para nuevas convocatorias.",
+    "requisitos": [],
+    "fechas": null,
+    "url": "https://www.pronabec.gob.pe/concursos-becas-creditos/",
+    "verificado": "2026-12-01"
+  },
+  {
+    "id": "escalas-pucp",
+    "nombre": "Escalas de pensiones de la PUCP",
+    "entidad": "Pontificia Universidad Católica del Perú",
+    "tipo": "escala-pensiones",
+    "estado": "permanente",
+    "resumen": "La PUCP aplica 9 escalas (G1–G9). En 2026-2 el valor del crédito va de S/ 304,60 (G1) a S/ 1 164,10 (G9) y la matrícula de S/ 125,10 a S/ 451,70.",
+    "requisitos": ["La escala se asigna según el proceso socioeconómico de la universidad."],
+    "fechas": "Valores del semestre 2026-2.",
+    "url": "https://estudiante.pucp.edu.pe/wp-content/uploads/2026/07/FOLLETO-2026-2-Pregrado-1.pdf",
+    "verificado": "2026-12-01",
+    "nota": "Ejemplo verificado de una universidad. Otras universidades privadas tienen sistemas propios: consulta su portal de admisión."
+  },
+  {
+    "id": "beca-generacion-bicentenario",
+    "nombre": "Beca Generación Bicentenario",
+    "entidad": "Pronabec",
+    "tipo": "beca",
+    "estado": "cerrada",
+    "resumen": "Beca de posgrado (maestría o doctorado) en el extranjero. No es para escolares ni para pregrado. La postulación de la convocatoria extraordinaria 2026 cerró el 13/11/2026.",
+    "requisitos": [],
+    "fechas": "Postulación 30/10–13/11/2026 (cerrada).",
+    "url": "https://www.pronabec.gob.pe/beca-generacion-bicentenario/",
+    "verificado": "2026-12-01"
+  }
+]

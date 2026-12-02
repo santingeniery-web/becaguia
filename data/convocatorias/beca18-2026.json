@@ -1,0 +1,30 @@
+{
+  "id": "beca18-2026",
+  "nombre": "Beca 18 – Convocatoria 2026 (histórica)",
+  "estado": "finalizada",
+  "inicio_estudios": "2026",
+  "becas_ofrecidas": null,
+  "becas_nota": "En septiembre de 2025 se anunciaron 20 000 becas; Andina (agosto de 2026) reportó 7 184 becas otorgadas tras cuatro momentos de selección. Las fuentes no coinciden, por eso no se fija una cifra.",
+  "pagina": "https://www.pronabec.gob.pe/beca-18-2026/",
+  "bases_url": null,
+  "verificado": "2026-12-01",
+  "resumen": "Convocatoria concluida (el cuarto y último momento cerró el 09/08/2026). Se conserva solo como referencia histórica: sus fechas y reglas NO aplican a la convocatoria 2027.",
+  "requisitos_generales": [
+    "Tenía 10 modalidades, incluida Beca Hijos de Docentes (BEAHD), que no existe en 2027.",
+    "Impedimento por estudios superiores previos con corte al 31/12/2025."
+  ],
+  "rendimiento_academico": [
+    "Tercio superior: Ordinaria, Huallaga, VRAEM y BEAHD; medio superior: Protección, CNA, PA, EIB y FF.AA.; REPARED con promedio mínimo de 12."
+  ],
+  "impedimentos": [],
+  "documentos": [],
+  "beneficios_generales": [],
+  "inscripcion_gratuita": null,
+  "etapas": [],
+  "cronograma": [
+    { "id": "enp-2026", "etapa": "Examen Nacional de Preselección 2026", "descripcion": "Según titulares de Andina; nota no abierta.", "inicio": "2025-11-16", "fin": null, "estado_dato": "referencial", "fuente": "https://www.pronabec.gob.pe/beca-18-2026/" },
+    { "id": "cierre-2026", "etapa": "Cierre del cuarto momento de selección", "descripcion": "Último momento de la convocatoria 2026.", "inicio": "2026-08-09", "fin": null, "estado_dato": "referencial", "fuente": "https://andina.pe/agencia/noticia-beca-18-10-mil-jovenes-aun-pueden-competir-las-ultimas-2-mil-becas-del-2026-1086240.aspx" }
+  ],
+  "modalidades": [],
+  "limitaciones": ["No se reconstruyó el cronograma completo de 2026; solo se registran las diferencias relevantes con 2027."]
+}

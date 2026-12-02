@@ -1,0 +1,138 @@
+{
+  "aviso": "Ejercicios de práctica NO oficiales creados por BecaGuía. No provienen de Pronabec ni de exámenes reales.",
+  "lectora": [
+    {
+      "id": "l-agua-1",
+      "tema": "Idea principal",
+      "texto": "En muchos distritos de Lima, el agua llega solo algunas horas al día. Las familias almacenan agua en baldes y tanques, lo que genera gastos y, si los recipientes no se tapan, riesgos para la salud. Especialistas señalan que reparar fugas en la red pública podría ahorrar más agua que construir nuevos reservorios, aunque esa tarea es menos visible y, por eso, suele recibir menos atención.",
+      "enunciado": "¿Cuál es la idea principal del texto?",
+      "opciones": [
+        "Las familias de Lima prefieren usar baldes en lugar de tanques.",
+        "Reparar fugas sería una solución eficaz para la escasez de agua, aunque recibe poca atención.",
+        "Construir reservorios es la única forma de abastecer a Lima.",
+        "El agua almacenada siempre causa enfermedades."
+      ],
+      "correcta": 1,
+      "pasos": [
+        "La idea principal resume todo el texto, no un detalle.",
+        "El texto presenta el problema (agua limitada) y destaca una solución poco atendida (reparar fugas).",
+        "La opción B recoge ambos elementos; las demás son detalles o exageraciones (\"siempre\", \"única\")."
+      ]
+    },
+    {
+      "id": "l-agua-2",
+      "tema": "Inferencia",
+      "texto": "En muchos distritos de Lima, el agua llega solo algunas horas al día. Las familias almacenan agua en baldes y tanques, lo que genera gastos y, si los recipientes no se tapan, riesgos para la salud. Especialistas señalan que reparar fugas en la red pública podría ahorrar más agua que construir nuevos reservorios, aunque esa tarea es menos visible y, por eso, suele recibir menos atención.",
+      "enunciado": "Del texto se infiere que las autoridades:",
+      "opciones": [
+        "podrían preferir obras visibles aunque sean menos eficientes.",
+        "ya repararon todas las fugas de la ciudad.",
+        "prohibieron almacenar agua en tanques.",
+        "no conocen el problema del agua."
+      ],
+      "correcta": 0,
+      "pasos": [
+        "Inferir es deducir algo que el texto no dice literalmente pero que se apoya en él.",
+        "El texto dice que reparar fugas \"es menos visible y, por eso, suele recibir menos atención\".",
+        "Se deduce que se priorizan obras visibles: opción A. Las otras no tienen apoyo en el texto."
+      ]
+    },
+    {
+      "id": "l-lectura-1",
+      "tema": "Propósito del autor",
+      "texto": "Leer veinte minutos al día no parece mucho. Sin embargo, en un año suma más de cien horas, tiempo suficiente para terminar una docena de libros. El hábito no depende de tener mucho tiempo libre, sino de elegir un momento fijo: el viaje en bus, antes de dormir o después del almuerzo. Quien empieza con poco y es constante suele avanzar más que quien espera el momento perfecto.",
+      "enunciado": "¿Cuál es el propósito principal del autor?",
+      "opciones": [
+        "Criticar a quienes no leen libros.",
+        "Explicar cuántos libros existen en el mundo.",
+        "Motivar a formar un hábito de lectura constante con poco tiempo diario.",
+        "Recomendar leer solo en el bus."
+      ],
+      "correcta": 2,
+      "pasos": [
+        "Pregúntate: ¿para qué escribió el autor este texto?",
+        "Usa datos (cien horas al año) y consejos (momento fijo, constancia) para animar al lector.",
+        "La opción C describe esa intención. La D toma un ejemplo como si fuera la idea central."
+      ]
+    },
+    {
+      "id": "l-lectura-2",
+      "tema": "Significado en contexto",
+      "texto": "Leer veinte minutos al día no parece mucho. Sin embargo, en un año suma más de cien horas, tiempo suficiente para terminar una docena de libros. El hábito no depende de tener mucho tiempo libre, sino de elegir un momento fijo: el viaje en bus, antes de dormir o después del almuerzo. Quien empieza con poco y es constante suele avanzar más que quien espera el momento perfecto.",
+      "enunciado": "En el texto, la palabra \"constante\" significa:",
+      "opciones": ["perseverante", "rápido", "cansado", "estricto"],
+      "correcta": 0,
+      "pasos": [
+        "Lee la oración completa: \"Quien empieza con poco y es constante suele avanzar más\".",
+        "Se refiere a mantener el hábito en el tiempo.",
+        "El sinónimo más adecuado es \"perseverante\"."
+      ]
+    }
+  ],
+  "verbal": [
+    {
+      "id": "v-sin-1",
+      "tema": "Sinónimos",
+      "enunciado": "Elige el sinónimo de DILIGENTE:",
+      "opciones": ["perezoso", "cuidadoso", "distraído", "lento"],
+      "correcta": 1,
+      "pasos": ["Diligente: que hace las cosas con cuidado y esmero.", "\"Cuidadoso\" comparte ese significado; \"perezoso\" es su antónimo."]
+    },
+    {
+      "id": "v-ant-1",
+      "tema": "Antónimos",
+      "enunciado": "Elige el antónimo de ESCASO:",
+      "opciones": ["poco", "abundante", "breve", "limitado"],
+      "correcta": 1,
+      "pasos": ["Escaso: que hay poca cantidad.", "Lo contrario es \"abundante\". \"Poco\" y \"limitado\" son sinónimos."]
+    },
+    {
+      "id": "v-ana-1",
+      "tema": "Analogías",
+      "enunciado": "LIBRO es a BIBLIOTECA como CUADRO es a:",
+      "opciones": ["pintor", "marco", "museo", "color"],
+      "correcta": 2,
+      "pasos": ["Relación: objeto → lugar donde se reúnen y exhiben muchos de ellos.", "Los cuadros se reúnen y exhiben en un museo."]
+    },
+    {
+      "id": "v-ana-2",
+      "tema": "Analogías",
+      "enunciado": "SEMILLA es a ÁRBOL como ESTUDIANTE es a:",
+      "opciones": ["profesional", "colegio", "cuaderno", "examen"],
+      "correcta": 0,
+      "pasos": ["Relación: etapa inicial → resultado de su desarrollo.", "Un estudiante, al formarse, llega a ser profesional."]
+    },
+    {
+      "id": "v-inc-1",
+      "tema": "Oraciones incompletas",
+      "enunciado": "Aunque el examen era ______, Rosa se preparó con tanta ______ que lo aprobó sin problemas.",
+      "opciones": ["fácil – pereza", "difícil – dedicación", "corto – rapidez", "largo – duda"],
+      "correcta": 1,
+      "pasos": ["\"Aunque\" anuncia un contraste.", "Un examen difícil contrasta con aprobarlo sin problemas gracias a la dedicación."]
+    },
+    {
+      "id": "v-con-1",
+      "tema": "Conectores",
+      "enunciado": "Estudió todos los días; ______, obtuvo una buena nota.",
+      "opciones": ["sin embargo", "por consiguiente", "aunque", "en cambio"],
+      "correcta": 1,
+      "pasos": ["La segunda idea es consecuencia de la primera.", "\"Por consiguiente\" es un conector de consecuencia; los demás expresan contraste."]
+    },
+    {
+      "id": "v-ter-1",
+      "tema": "Término excluido",
+      "enunciado": "Señala el término que no corresponde al grupo:",
+      "opciones": ["alegría", "entusiasmo", "júbilo", "tristeza"],
+      "correcta": 3,
+      "pasos": ["Alegría, entusiasmo y júbilo expresan estados de ánimo positivos.", "\"Tristeza\" es lo opuesto: es el término excluido."]
+    },
+    {
+      "id": "v-ora-1",
+      "tema": "Plan de redacción",
+      "enunciado": "Ordena: (I) Revisó sus respuestas. (II) Leyó las instrucciones. (III) Entregó el examen. (IV) Resolvió las preguntas.",
+      "opciones": ["II – IV – I – III", "I – II – III – IV", "IV – II – I – III", "II – I – IV – III"],
+      "correcta": 0,
+      "pasos": ["Busca la secuencia lógica: primero se leen las instrucciones (II).", "Luego se resuelve (IV), se revisa (I) y finalmente se entrega (III)."]
+    }
+  ]
+}

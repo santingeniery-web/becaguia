@@ -1,0 +1,178 @@
+{
+  "id": "beca18-2027",
+  "nombre": "Beca 18 y Becas Especiales – Convocatoria 2027",
+  "estado": "en-curso",
+  "inicio_estudios": "2027",
+  "becas_ofrecidas": 6000,
+  "becas_nota": "Hasta 6 000 becas según el art. 5.1 de las bases (RDE N.° 175-2026): 1 800 en el primer momento de selección y 4 200 en el segundo. Al menos 3 000 para instituciones públicas y al menos 30 para personas con discapacidad. La página web de Beca 18 mostraba el texto «1000 becas integrales»; prevalece la cifra de la resolución.",
+  "pagina": "https://www.pronabec.gob.pe/Beca-18/",
+  "bases_url": "https://cdn.www.gob.pe/uploads/document/file/10770730/8704555-rde1752026_basesbeca182027-1635-09102026-093719.pdf?v=1791600160",
+  "verificado": "2026-12-01",
+  "resumen": "Convocatoria que otorga becas integrales para iniciar estudios superiores en 2027. Bases aprobadas por la RDE N.° 175-2026-MINEDU/VMGI-PRONABEC (09/10/2026), modificadas por las RDE N.° 180-2026 y N.° 182-2026. Tiene dos etapas: Preselección (con el Examen Nacional de Preselección, ENP) y Selección (en dos momentos). Al 1 de diciembre de 2026 la inscripción al ENP ya cerró y el concurso está en la fase de asignación de puntajes y preselección.",
+  "requisitos_generales": [
+    "Tener nacionalidad peruana (se verifica con RENIEC).",
+    "No superar la edad máxima de tu modalidad a la fecha de publicación de las bases. Quien acredita discapacidad no tiene límite de edad.",
+    "Estar cursando el último grado de secundaria en 2026 o haber egresado (EBR, EBA o EBE). En la modalidad Ordinaria, haber egresado entre 2023 y 2026 (no aplica a personas con discapacidad).",
+    "Tener alto rendimiento académico en los dos últimos grados concluidos (por ejemplo, 3.° y 4.° si cursas 5.°), según el nivel que exige cada modalidad.",
+    "Acreditar la condición de vulnerabilidad o situación especial de tu modalidad.",
+    "Firmar las declaraciones juradas que genera el módulo de inscripción (veracidad, no tener impedimentos y, si eres mayor de 18, no registrar antecedentes).",
+    "Para la etapa de Selección: haber ingresado a una institución, sede y carrera elegible para iniciar estudios en 2027 y presentar el certificado de toda la secundaria aprobada."
+  ],
+  "rendimiento_academico": [
+    "Tercio superior: Ordinaria, Huallaga y VRAEM.",
+    "Medio superior: Protección, Comunidades Nativas Amazónicas, Pueblo Afroperuano, Educación Intercultural Bilingüe y Fuerzas Armadas.",
+    "Promedio mínimo de 12: REPARED.",
+    "Se calcula con datos del SIAGIE de tus dos últimos grados concluidos. Si no estás de acuerdo, puedes presentar la Constancia de Orden de Mérito o una Constancia de Alto Rendimiento firmada por el director. Los estudiantes COAR que cursaron esos grados en COAR cumplen automáticamente."
+  ],
+  "impedimentos": [
+    "Haber cursado, culminado o estar cursando estudios superiores antes del 31/12/2026 (salvo REPARED, donde solo impide estar cursándolos, o si tienes resolución de retiro total emitida antes de esa fecha).",
+    "Haber recibido una beca del Estado o privada para el mismo nivel de estudios (salvo que no recibieras beneficio económico).",
+    "Haber renunciado o perdido una beca o crédito de Pronabec del mismo nivel, mientras dure el impedimento.",
+    "Haber falseado información socioeconómica o académica, o haber presentado información no veraz que anuló un beneficio.",
+    "Tener deudas exigibles con el Estado por becas o créditos educativos, o estar ejecutando o haber incumplido un Compromiso de Servicio al Perú.",
+    "Estar postulando a otra beca o crédito de Pronabec del mismo nivel o ser beneficiario activo de otra beca o crédito de Pronabec.",
+    "Ser servidor público o trabajar en Pronabec (hasta un año después), o ser pariente cercano de su personal.",
+    "Registrar antecedentes penales, policiales o judiciales, o estar en el REDAM (mayores de edad).",
+    "Haber sido miembro de organizaciones subversivas o estar procesado por terrorismo o apología, entre otros supuestos del art. 10.1 de las bases."
+  ],
+  "documentos": [
+    "DNI (la identidad se verifica en línea; no se sube foto del DNI salvo que el sistema lo pida).",
+    "Si el SIAGIE no tiene tus notas: Certificado Oficial de Estudios o Constancia de Logros de Aprendizaje de los dos últimos grados; si cursas 5.°, Constancia de Matrícula 2026.",
+    "Si discutes tu ubicación en el rendimiento: Constancia de Orden de Mérito del SIAGIE o Constancia de Alto Rendimiento firmada por el director.",
+    "Documentos de tu modalidad: constancia de protección estatal (Anexo 5), DJ de lengua originaria (Anexo 6), constancia de pertenencia CNA o afroperuana (Anexo 7), libreta o constancia militar, certificado RUV/REBRED, según corresponda.",
+    "Si eres menor de edad: tu padre, madre, apoderado o tutor te representa con su propio código de firma; si es otra persona, carta poder (Anexo 3) o documento de tutela.",
+    "Opcionales para puntaje adicional: certificado o carné CONADIS, constancia de bombero, voluntariado MIMP, certificados de concursos educativos o Juegos Deportivos Escolares (etapa nacional), entre otros.",
+    "En la Selección: constancia de ingreso a la institución, sede y carrera elegible; certificado de toda la secundaria; Ficha de Postulación (Anexo 11).",
+    "En la Aceptación: Formato de Aceptación (Anexo 12) y Compromiso de Servicio al Perú (Anexo 13), firmados electrónicamente."
+  ],
+  "beneficios_generales": [
+    "Matrícula y pensión de estudios.",
+    "Nivelación académica dentro del primer ciclo, si forma parte de la malla curricular.",
+    "Obtención del grado o título (durante ese periodo no se cubren alimentación, alojamiento ni movilidad).",
+    "Costo de un examen o carpeta de admisión: solo en instituciones públicas, si la institución no lo exoneró y solo para quien obtiene la beca (con comprobante).",
+    "Idioma inglés desde el segundo año, según disponibilidad presupuestal (*).",
+    "Alimentación, alojamiento, movilidad local, materiales de estudio, útiles, vestimenta o uniforme y computadora portátil o equipo similar (*).",
+    "Transporte interprovincial solo al inicio y al término de la beca, desde tu provincia de origen (*).",
+    "(*) Solo para Beca 18 Ordinaria y para becas especiales cuyo hogar tenga clasificación de pobreza o pobreza extrema en el SISFOH. Los montos dependen de las normas de subvenciones de Pronabec (no verificados por BecaGuía)."
+  ],
+  "inscripcion_gratuita": true,
+  "etapas": [
+    { "id": "requisitos", "nombre": "Cumplir requisitos generales", "significado": "Reúnes las condiciones de las bases para inscribirte. No garantiza nada más: todavía no estás inscrito ni apto." },
+    { "id": "apto", "nombre": "Ser declarado APTO", "significado": "Pronabec revisó tu inscripción y te autoriza a rendir el ENP. Se publica por Resolución Jefatural." },
+    { "id": "preseleccionado", "nombre": "Ser preseleccionado", "significado": "Superaste el puntaje mínimo del ENP y quedaste dentro del cupo de tu modalidad. Todavía NO tienes beca: solo puedes postular a la Selección." },
+    { "id": "ingreso", "nombre": "Ingresar a una universidad o instituto", "significado": "Aprobaste la admisión de una institución, sede y carrera elegible. Es requisito para postular a la Selección, pero lo decide la institución, no Pronabec." },
+    { "id": "seleccionado", "nombre": "Ser seleccionado", "significado": "Pronabec te asignó una beca según tu puntaje de selección y los criterios de distribución. Debes aceptarla en plazo." },
+    { "id": "aceptacion", "nombre": "Aceptar la beca", "significado": "Firmas electrónicamente el Formato de Aceptación y el Compromiso de Servicio al Perú. Si no lo haces a tiempo, la beca pasa a otra persona." },
+    { "id": "becario", "nombre": "Ser becario", "significado": "Pronabec publica la Resolución que te reconoce como becario. Desde ahí corren los beneficios y tus obligaciones." }
+  ],
+  "cronograma": [
+    { "id": "inscripcion-enp", "etapa": "Inscripción al ENP", "descripcion": "Registro virtual en el módulo SIBEC y carga de documentos. Ampliada por la RDE 182-2026.", "inicio": "2026-10-09", "fin": "2026-10-18", "estado_dato": "confirmado", "fuente": "https://cdn.www.gob.pe/uploads/document/file/10807809/8729620-rde-n-182-2026-minedu-vmgi-pronabec.pdf?v=1792174488", "nota": "Cerró el 18/10/2026 a las 11:59:59 (mediodía)." },
+    { "id": "revision-inscripcion", "etapa": "Revisión de la inscripción", "descripcion": "Verificación automática y manual de requisitos.", "inicio": "2026-10-10", "fin": "2026-11-06", "estado_dato": "confirmado", "fuente": "https://cdn.www.gob.pe/uploads/document/file/10807809/8729620-rde-n-182-2026-minedu-vmgi-pronabec.pdf?v=1792174488" },
+    { "id": "aptos", "etapa": "Publicación de postulantes aptos", "descripcion": "Resolución Jefatural con resultados APTO / NO APTO.", "inicio": "2026-11-11", "fin": null, "estado_dato": "confirmado", "fuente": "https://www.pronabec.gob.pe/Beca-18/", "nota": "Publicada como RJ N.° 3242-2026, con resoluciones posteriores de nuevos resultados." },
+    { "id": "enp", "etapa": "Examen Nacional de Preselección (ENP)", "descripcion": "Examen presencial y simultáneo a nivel nacional: 30 preguntas de matemática y 30 de comprensión lectora.", "inicio": "2026-11-22", "fin": null, "estado_dato": "confirmado", "fuente": "https://cdn.www.gob.pe/uploads/document/file/10807809/8729620-rde-n-182-2026-minedu-vmgi-pronabec.pdf?v=1792174488", "nota": "Fecha programada confirmada; BecaGuía no encontró un reporte oficial posterior sobre su desarrollo." },
+    { "id": "puntajes-preseleccion", "etapa": "Asignación de puntajes y preselección", "descripcion": "Pronabec ordena por puntaje a quienes superaron el mínimo.", "inicio": "2026-12-07", "fin": "2026-12-22", "estado_dato": "confirmado", "fuente": "https://cdn.www.gob.pe/uploads/document/file/10807809/8729620-rde-n-182-2026-minedu-vmgi-pronabec.pdf?v=1792174488" },
+    { "id": "preseleccionados", "etapa": "Publicación de preseleccionados", "descripcion": "Resolución Jefatural con la lista de preseleccionados por modalidad.", "inicio": "2026-12-23", "fin": null, "estado_dato": "confirmado", "fuente": "https://cdn.www.gob.pe/uploads/document/file/10807809/8729620-rde-n-182-2026-minedu-vmgi-pronabec.pdf?v=1792174488" },
+    { "id": "postulacion-1", "etapa": "Postulación a la Selección – 1.er momento", "descripcion": "Solo preseleccionados que ya ingresaron a una institución elegible.", "inicio": "2027-01-07", "fin": "2027-02-25", "estado_dato": "confirmado", "fuente": "https://cdn.www.gob.pe/uploads/document/file/10770730/8704555-rde1752026_basesbeca182027-1635-09102026-093719.pdf?v=1791600160" },
+    { "id": "subsanacion-1", "etapa": "Subsanación – 1.er momento", "descripcion": "Corrección de observaciones de forma por el buzón SIBEC.", "inicio": "2027-02-15", "fin": "2027-03-08", "estado_dato": "confirmado", "fuente": "https://cdn.www.gob.pe/uploads/document/file/10770730/8704555-rde1752026_basesbeca182027-1635-09102026-093719.pdf?v=1791600160" },
+    { "id": "resultados-1", "etapa": "Resultados de selección – 1.er momento", "descripcion": "Resolución con seleccionados, no seleccionados y no aptos.", "inicio": "2027-03-22", "fin": null, "estado_dato": "confirmado", "fuente": "https://cdn.www.gob.pe/uploads/document/file/10770730/8704555-rde1752026_basesbeca182027-1635-09102026-093719.pdf?v=1791600160" },
+    { "id": "aceptacion-1", "etapa": "Aceptación de la beca – 1.er momento", "descripcion": "Firma del Formato de Aceptación y del Compromiso de Servicio al Perú.", "inicio": "2027-03-23", "fin": "2027-03-29", "estado_dato": "confirmado", "fuente": "https://cdn.www.gob.pe/uploads/document/file/10770730/8704555-rde1752026_basesbeca182027-1635-09102026-093719.pdf?v=1791600160" },
+    { "id": "becarios-1", "etapa": "Relación de becarios – 1.er momento", "descripcion": "Resolución que reconoce a los becarios.", "inicio": "2027-03-30", "fin": null, "estado_dato": "confirmado", "fuente": "https://cdn.www.gob.pe/uploads/document/file/10770730/8704555-rde1752026_basesbeca182027-1635-09102026-093719.pdf?v=1791600160" },
+    { "id": "postulacion-2", "etapa": "Postulación a la Selección – 2.º momento", "descripcion": "Pueden postular también quienes no fueron seleccionados o no aceptaron en el 1.er momento.", "inicio": "2027-04-07", "fin": "2027-04-30", "estado_dato": "confirmado", "fuente": "https://cdn.www.gob.pe/uploads/document/file/10770730/8704555-rde1752026_basesbeca182027-1635-09102026-093719.pdf?v=1791600160" },
+    { "id": "subsanacion-2", "etapa": "Subsanación – 2.º momento", "descripcion": "Corrección de observaciones de forma.", "inicio": "2027-04-19", "fin": "2027-05-10", "estado_dato": "confirmado", "fuente": "https://cdn.www.gob.pe/uploads/document/file/10770730/8704555-rde1752026_basesbeca182027-1635-09102026-093719.pdf?v=1791600160" },
+    { "id": "resultados-2", "etapa": "Resultados de selección – 2.º momento", "descripcion": "Resolución con seleccionados.", "inicio": "2027-05-24", "fin": null, "estado_dato": "confirmado", "fuente": "https://cdn.www.gob.pe/uploads/document/file/10770730/8704555-rde1752026_basesbeca182027-1635-09102026-093719.pdf?v=1791600160" },
+    { "id": "aceptacion-2", "etapa": "Aceptación de la beca – 2.º momento", "descripcion": "Firma electrónica de aceptación.", "inicio": "2027-05-25", "fin": "2027-05-31", "estado_dato": "confirmado", "fuente": "https://cdn.www.gob.pe/uploads/document/file/10770730/8704555-rde1752026_basesbeca182027-1635-09102026-093719.pdf?v=1791600160" },
+    { "id": "becarios-2", "etapa": "Relación de becarios – 2.º momento", "descripcion": "Resolución que reconoce a los becarios.", "inicio": "2027-06-01", "fin": null, "estado_dato": "confirmado", "fuente": "https://cdn.www.gob.pe/uploads/document/file/10770730/8704555-rde1752026_basesbeca182027-1635-09102026-093719.pdf?v=1791600160" },
+    { "id": "lista-ies-2027", "etapa": "Lista de instituciones, sedes y carreras elegibles 2027", "descripcion": "Se aprueba por Resolución Jefatural hasta el inicio de la etapa de Selección.", "inicio": null, "fin": null, "estado_dato": "por-publicar", "fuente": "https://www.pronabec.gob.pe/beca-18-lista-ies/", "nota": "Al 01/12/2026 la página aún muestra la lista de la convocatoria 2026." }
+  ],
+  "modalidades": [
+    {
+      "id": "ordinaria", "nombre": "Beca 18 Ordinaria", "resumen": "Para jóvenes de alto rendimiento cuyo hogar está en pobreza o pobreza extrema.", "dirigida_a": "Estudiantes de 5.° de secundaria o egresados entre 2023 y 2026.",
+      "edad": { "limite": 22, "regla": "Menor de 22 años a la fecha de publicación de las bases.", "excepcion_discapacidad": "Sin límite de edad ni de año de egreso si acreditas discapacidad." },
+      "requisitos": ["Tercio superior en los dos últimos grados concluidos.", "Hogar con clasificación socioeconómica (SISFOH) de pobreza o pobreza extrema vigente.", "Egreso de secundaria entre 2023 y 2026 (o cursando 5.° en 2026)."],
+      "acreditacion": ["La clasificación SISFOH se verifica en línea en varias fases (inscripción, revisión, postulación y subsanación)."],
+      "beneficios": ["Académicos y no académicos completos (alimentación, alojamiento, movilidad, laptop, etc.) según las normas de Pronabec."],
+      "restricciones": ["Puntaje mínimo en el ENP: 84 de 120.", "Ninguna región puede concentrar más del 36 % de los preseleccionados."],
+      "fuente": "https://cdn.www.gob.pe/uploads/document/file/10770730/8704555-rde1752026_basesbeca182027-1635-09102026-093719.pdf?v=1791600160", "estado_dato": "confirmado"
+    },
+    {
+      "id": "proteccion", "nombre": "Beca Protección", "resumen": "Para adolescentes y jóvenes que estuvieron bajo protección del Estado.", "dirigida_a": "Personas con antecedente de protección estatal (desprotección familiar, abandono o riesgo) durante la adolescencia.",
+      "edad": { "limite": 22, "regla": "Menor de 22 años a la fecha de publicación de las bases.", "excepcion_discapacidad": "Sin límite de edad si acreditas discapacidad." },
+      "requisitos": ["Medio superior en los dos últimos grados concluidos.", "Figurar en la base del MIMP y cargar la Constancia de antecedente de Protección Estatal (Anexo 5)."],
+      "acreditacion": ["Si no figuras en la base del MIMP: Anexo 5 más oficio o resolución de la UPE del MIMP o de un Juzgado que declare la desprotección y disponga el acogimiento."],
+      "beneficios": ["Académicos. Los no académicos y el inglés solo si tu hogar tiene clasificación de pobreza o pobreza extrema."],
+      "restricciones": ["Puntaje mínimo en el ENP: 66 de 120."],
+      "fuente": "https://cdn.www.gob.pe/uploads/document/file/10770730/8704555-rde1752026_basesbeca182027-1635-09102026-093719.pdf?v=1791600160", "estado_dato": "confirmado"
+    },
+    {
+      "id": "huallaga", "nombre": "Beca Huallaga", "resumen": "Para estudiantes o egresados de colegios ubicados en distritos de la zona del Huallaga.", "dirigida_a": "Estudiantes o egresados de una institución educativa de un distrito del Anexo 9 de las bases.",
+      "edad": { "limite": 22, "regla": "Menor de 22 años a la fecha de publicación de las bases.", "excepcion_discapacidad": "Sin límite de edad si acreditas discapacidad." },
+      "requisitos": ["Tercio superior en los dos últimos grados concluidos.", "Haber estudiado en un colegio del ámbito Huallaga: los últimos 2 años (egresados) o los últimos 3 años incluido el actual (estudiantes)."],
+      "acreditacion": ["Se verifica por el código modular del colegio."],
+      "beneficios": ["Académicos. Los no académicos y el inglés solo con clasificación de pobreza o pobreza extrema."],
+      "restricciones": ["Puntaje mínimo en el ENP: 66 de 120."],
+      "fuente": "https://cdn.www.gob.pe/uploads/document/file/10770730/8704555-rde1752026_basesbeca182027-1635-09102026-093719.pdf?v=1791600160", "estado_dato": "confirmado"
+    },
+    {
+      "id": "vraem", "nombre": "Beca VRAEM", "resumen": "Para estudiantes o egresados de colegios del Valle de los ríos Apurímac, Ene y Mantaro.", "dirigida_a": "Estudiantes o egresados de una institución educativa de un distrito del Anexo 8 de las bases.",
+      "edad": { "limite": 22, "regla": "Menor de 22 años a la fecha de publicación de las bases.", "excepcion_discapacidad": "Sin límite de edad si acreditas discapacidad." },
+      "requisitos": ["Tercio superior en los dos últimos grados concluidos.", "Haber estudiado en un colegio del ámbito VRAEM: los últimos 2 años (egresados) o los últimos 3 años incluido el actual (estudiantes)."],
+      "acreditacion": ["Se verifica por el código modular del colegio."],
+      "beneficios": ["Académicos. Los no académicos y el inglés solo con clasificación de pobreza o pobreza extrema."],
+      "restricciones": ["Puntaje mínimo en el ENP: 66 de 120."],
+      "fuente": "https://cdn.www.gob.pe/uploads/document/file/10770730/8704555-rde1752026_basesbeca182027-1635-09102026-093719.pdf?v=1791600160", "estado_dato": "confirmado"
+    },
+    {
+      "id": "repared", "nombre": "Beca REPARED", "resumen": "Para víctimas de la violencia ocurrida entre 1980 y 2000 o sus familiares inscritos como beneficiarios.", "dirigida_a": "Personas inscritas en el Registro Único de Víctimas (RUV) o en el REBRED.",
+      "edad": { "limite": null, "regla": "Sin límite de edad.", "excepcion_discapacidad": null },
+      "requisitos": ["Promedio mínimo de 12 en los dos últimos grados concluidos.", "Figurar en el RUV o REBRED según la base del Consejo de Reparaciones, o cargar el Certificado de Acreditación."],
+      "acreditacion": ["No pueden participar quienes inscribieron la transferencia del beneficio en el REBRED.", "Haber cursado o culminado estudios superiores no es impedimento; solo lo es estar cursándolos."],
+      "beneficios": ["Académicos. Los no académicos y el inglés solo con clasificación de pobreza o pobreza extrema."],
+      "restricciones": ["Puntaje mínimo en el ENP: 66 de 120."],
+      "fuente": "https://cdn.www.gob.pe/uploads/document/file/10770730/8704555-rde1752026_basesbeca182027-1635-09102026-093719.pdf?v=1791600160", "estado_dato": "confirmado"
+    },
+    {
+      "id": "cna", "nombre": "Beca Comunidades Nativas Amazónicas (CNA)", "resumen": "Para miembros de comunidades nativas amazónicas.", "dirigida_a": "Personas que pertenecen a una comunidad nativa amazónica registrada.",
+      "edad": { "limite": null, "regla": "Sin límite de edad.", "excepcion_discapacidad": null },
+      "requisitos": ["Medio superior en los dos últimos grados concluidos.", "Constancia de Pertenencia a una CNA (Anexo 7); la comunidad y quien firma deben figurar en la base del Ministerio de Cultura u otra oficial."],
+      "acreditacion": ["Por la RDE 180-2026 se acepta excepcionalmente la constancia de la convocatoria 2026, sujeta a fiscalización."],
+      "beneficios": ["Académicos. Los no académicos y el inglés solo con clasificación de pobreza o pobreza extrema."],
+      "restricciones": ["Puntaje mínimo en el ENP: 66 de 120."],
+      "fuente": "https://cdn.www.gob.pe/uploads/document/file/10801745/8725382-rde-n-180-2026-minedu-vmgi-pronabec.pdf?v=1792099317", "estado_dato": "confirmado"
+    },
+    {
+      "id": "pa", "nombre": "Beca Pueblo Afroperuano (PA)", "resumen": "Para personas que pertenecen al pueblo afroperuano.", "dirigida_a": "Personas con constancia de pertenencia al pueblo afroperuano.",
+      "edad": { "limite": null, "regla": "Sin límite de edad.", "excepcion_discapacidad": null },
+      "requisitos": ["Medio superior en los dos últimos grados concluidos.", "Constancia de Pertenencia al Pueblo Afroperuano (Anexo 7), firmada por un representante acreditado ante el Ministerio de Cultura."],
+      "acreditacion": [],
+      "beneficios": ["Académicos. Los no académicos y el inglés solo con clasificación de pobreza o pobreza extrema."],
+      "restricciones": ["Puntaje mínimo en el ENP: 66 de 120."],
+      "fuente": "https://cdn.www.gob.pe/uploads/document/file/10770730/8704555-rde1752026_basesbeca182027-1635-09102026-093719.pdf?v=1791600160", "estado_dato": "confirmado"
+    },
+    {
+      "id": "eib", "nombre": "Beca Educación Intercultural Bilingüe (EIB)", "resumen": "Para quienes dominan una lengua originaria y quieren ser docentes EIB.", "dirigida_a": "Personas con dominio de una lengua originaria del listado oficial.",
+      "edad": { "limite": null, "regla": "Sin límite de edad.", "excepcion_discapacidad": null },
+      "requisitos": ["Medio superior en los dos últimos grados concluidos.", "Declaración Jurada de Dominio de Lengua Originaria (Anexo 6)."],
+      "acreditacion": ["En la selección, la constancia de ingreso debe indicar la lengua evaluada por la institución."],
+      "beneficios": ["Académicos. Los no académicos y el inglés solo con clasificación de pobreza o pobreza extrema."],
+      "restricciones": ["Única carrera elegible: Educación Intercultural Bilingüe (inicial, primaria o secundaria).", "Puntaje mínimo en el ENP: 66 de 120."],
+      "fuente": "https://cdn.www.gob.pe/uploads/document/file/10770730/8704555-rde1752026_basesbeca182027-1635-09102026-093719.pdf?v=1791600160", "estado_dato": "confirmado"
+    },
+    {
+      "id": "ffaa", "nombre": "Beca Fuerzas Armadas (FF.AA.)", "resumen": "Para licenciados del Servicio Militar Voluntario.", "dirigida_a": "Licenciados con al menos 12 meses de servicio militar voluntario.",
+      "edad": { "limite": 31, "regla": "Menor de 31 años a la fecha de publicación de las bases.", "excepcion_discapacidad": "Sin límite de edad si acreditas discapacidad." },
+      "requisitos": ["Medio superior en los dos últimos grados concluidos.", "Ser licenciado del Servicio Militar Voluntario con mínimo 12 meses de servicio."],
+      "acreditacion": ["Figurar en la base del Ministerio de Defensa o cargar la libreta militar (ambas caras) o una constancia."],
+      "beneficios": ["Académicos. Los no académicos y el inglés solo con clasificación de pobreza o pobreza extrema."],
+      "restricciones": ["Puntaje mínimo en el ENP: 66 de 120."],
+      "fuente": "https://cdn.www.gob.pe/uploads/document/file/10770730/8704555-rde1752026_basesbeca182027-1635-09102026-093719.pdf?v=1791600160", "estado_dato": "confirmado"
+    }
+  ],
+  "limitaciones": [
+    "La lista de instituciones, sedes y carreras elegibles para 2027 aún no se publica.",
+    "No se verificó la fecha exacta de publicación de las bases, que define el corte de edad (la RDE está fechada el 09/10/2026).",
+    "No se publicó la duración del ENP ni un temario detallado; las bases solo indican competencias matemática y lectora.",
+    "BecaGuía no revisó los montos de las subvenciones (normas de subvenciones de Pronabec).",
+    "No se encontró un reporte oficial sobre el desarrollo del ENP del 22/11/2026.",
+    "Las páginas de gob.pe bloquearon la lectura automatizada; algunos enlaces de trámites no se pudieron abrir."
+  ]
+}
