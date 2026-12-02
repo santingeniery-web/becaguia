@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>BecaGuía – Informe del proyecto</title>
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+<div class="portada">
+  <div>
+    <div class="marca">
+      <svg width="54" height="54" viewBox="0 0 40 40"><rect width="40" height="40" rx="10" fill="#175DCC"/><path d="M8 13.5c4-1.6 8-1.4 12 1.2v15.6c-4-2.6-8-2.8-12-1.2z" fill="#fff"/><path d="M32 13.5c-4-1.6-8-1.4-12 1.2v15.6c4-2.6 8-2.8 12-1.2z" fill="#DCE8FB"/><path d="M20 6.5l4.2 6.1h-2.6v6.2h-3.2v-6.2h-2.6z" fill="#16A085"/></svg>
+      <span>BecaGuía</span>
+    </div>
+  </div>
+  <div>
+    <h1>Informe del proyecto</h1>
+    <p class="sub">Tutor virtual para facilitar el acceso a información sobre Beca 18 y la educación universitaria en Lima Metropolitana. Tu futuro empieza aquí.</p>
+    <div class="franja"></div>
+    <table class="datos">
+      <tr><td>Tipo de proyecto</td><td>Proyecto universitario de orientación educativa</td></tr>
+      <tr><td>Objetivo de desarrollo</td><td>ODS 4 – Educación de calidad</td></tr>
+      <tr><td>Sitio público</td><td><b>https://becaguia.vercel.app</b></td></tr>
+      <tr><td>Repositorio</td><td>https://github.com/santingeniery-web/becaguia</td></tr>
+      <tr><td>Fecha de los datos</td><td>1 de diciembre de 2026</td></tr>
+    </table>
+  </div>
+  <p class="pie">BecaGuía es un proyecto educativo independiente. No forma parte de Pronabec, del Gobierno del Perú ni de ninguna universidad, y no adjudica becas.</p>
+</div>
+
+<section class="salto">
+  <h2>1. Resumen</h2>
+  <p>BecaGuía es una aplicación web gratuita que funciona como un tutor educativo virtual. Explica, con lenguaje sencillo, cómo funciona Beca 18, qué requisitos pide, qué fechas tiene la convocatoria vigente, qué beneficios cubre y qué universidades de Lima Metropolitana existen, siempre indicando la fuente oficial y la fecha en que se verificó cada dato.</p>
+  <p>El proyecto incluye un chatbot que entiende preguntas escritas con errores, jerga juvenil o de forma incompleta; un evaluador orientativo de requisitos; un directorio y comparador de universidades; una ruta paso a paso hacia la beca; un cronograma; ejercicios de preparación para el examen y una sección de alternativas cuando la beca no es posible.</p>
+  <div class="kpis">
+    <div class="kpi"><b>37</b><span>universidades de Lima registradas</span></div>
+    <div class="kpi"><b>995</b><span>registros de carreras</span></div>
+    <div class="kpi"><b>39</b><span>registros verificados de conocimiento</span></div>
+    <div class="kpi"><b>27</b><span>fuentes oficiales catalogadas</span></div>
+  </div>
+</section>
+
+<section>
+  <h2>2. Problema y justificación</h2>
+  <p>Muchos estudiantes peruanos no acceden a Beca 18 o a la universidad por falta de información clara, no por falta de capacidad. Desconocen qué es la clasificación socioeconómica (SISFOH), cuándo inscribirse, qué documentos preparar, qué cubre la beca o qué hacer si no cumplen un requisito. La información oficial existe, pero está repartida en bases extensas, resoluciones y páginas institucionales escritas en lenguaje administrativo.</p>
+  <p>BecaGuía reduce esa brecha informativa reuniendo los datos oficiales y presentándolos como una conversación, con orientación individual y herramientas interactivas. Así contribuye al ODS 4, que busca garantizar una educación inclusiva y equitativa de calidad.</p>
+  <h3>Público objetivo</h3>
+  <ul>
+    <li>Estudiantes de 4.° y 5.° de secundaria y egresados.</li>
+    <li>Jóvenes con dificultades económicas interesados en estudiar en Lima Metropolitana.</li>
+    <li>Padres de familia, docentes y orientadores.</li>
+  </ul>
+</section>
+
+<section>
+  <h2>3. Objetivos</h2>
+  <h3>Objetivo general</h3>
+  <p>Desarrollar una aplicación web funcional y gratuita que facilite el acceso a información verificada sobre Beca 18 y la educación universitaria en Lima Metropolitana.</p>
+  <h3>Objetivos específicos</h3>
+  <ul>
+    <li>Responder preguntas en lenguaje natural con información respaldada por fuentes oficiales.</li>
+    <li>Orientar sobre requisitos y modalidades sin pedir datos personales sensibles.</li>
+    <li>Permitir buscar y comparar universidades y carreras.</li>
+    <li>Explicar el proceso completo de la beca y diferenciar sus etapas.</li>
+    <li>Ofrecer práctica para el examen y alternativas si la beca no es posible.</li>
+    <li>Publicar la aplicación en internet sin costo y con acceso desde celulares.</li>
+  </ul>
+</section>
+
+<section>
+  <h2>4. Investigación y fuentes</h2>
+  <p>Antes de programar se investigaron las fuentes oficiales. Se priorizaron las bases y resoluciones sobre la prensa, y cada dato se registró con su URL y fecha de verificación. Lo que no pudo comprobarse quedó marcado como «no verificado» o «pendiente».</p>
+  <table>
+    <tr><th>Fuente</th><th>Uso</th></tr>
+    <tr><td>Bases de Beca 18-2027 (RDE N.° 175-2026-MINEDU/VMGI-PRONABEC)</td><td>Requisitos, modalidades, beneficios, impedimentos, examen, puntajes, cronograma de selección y obligaciones</td></tr>
+    <tr><td>RDE N.° 180-2026 y N.° 182-2026</td><td>Acreditación de la modalidad CNA y ampliación de la inscripción</td></tr>
+    <tr><td>Decreto Supremo N.° 017-2026-MINEDU</td><td>Pérdida de la beca, cursos desaprobados y cambio de carrera</td></tr>
+    <tr><td>Páginas de Pronabec (Beca 18, lista de IES, Prepárate, concursos)</td><td>Canales oficiales, universidades elegibles 2026, preparación, alternativas</td></tr>
+    <tr><td>Páginas web de 37 universidades y SUNEDU</td><td>Carreras, sedes, admisión y licenciamiento</td></tr>
+    <tr><td>Diario oficial El Peruano y agencia Andina</td><td>Respaldo (por ejemplo, trámite de la clasificación socioeconómica)</td></tr>
+  </table>
+  <h3>Hallazgos principales</h3>
+  <ul>
+    <li>La convocatoria 2027 ofrece <b>hasta 6 000 becas</b>, no 1 000 como aparecía en el texto de una página web. Prevalece la resolución oficial.</li>
+    <li>La inscripción al examen cerró el 18/10/2026 al mediodía; el examen fue el 22/11/2026 y los preseleccionados se publican el 23/12/2026.</li>
+    <li>La lista de universidades elegibles para 2027 <b>aún no se ha publicado</b>. Por eso BecaGuía las muestra como «pendiente» y usa la lista 2026 solo como referencia histórica.</li>
+    <li>En 2027, en universidades privadas solo serán elegibles carreras priorizadas y no tradicionales.</li>
+  </ul>
+</section>
+
+<section>
+  <h2>5. Funcionalidades</h2>
+  <table>
+    <tr><th style="width:32%">Módulo</th><th>Qué hace</th></tr>
+    <tr><td><b>Tutor virtual</b> (/chat)</td><td>Chatbot que responde con fuentes, conserva el contexto, sugiere preguntas relacionadas y permite copiar, valorar, reintentar y borrar el historial.</td></tr>
+    <tr><td><b>Requisitos y modalidades</b> (/requisitos)</td><td>Explica las 9 modalidades, beneficios, impedimentos, documentos y etapas. Incluye un evaluador orientativo con cinco resultados posibles y sin porcentajes de probabilidad.</td></tr>
+    <tr><td><b>Encuentra tu universidad</b> (/universidades)</td><td>Buscador con filtros por carrera, gestión, distrito, modalidad de estudio y estado de elegibilidad, con una ficha por universidad.</td></tr>
+    <tr><td><b>Comparador</b> (/comparar)</td><td>Compara hasta tres universidades lado a lado, sin rankings arbitrarios.</td></tr>
+    <tr><td><b>Mi ruta</b> (/mi-ruta)</td><td>Doce pasos con tareas, fechas, recursos y barra de progreso guardada en el dispositivo.</td></tr>
+    <tr><td><b>Cronograma</b> (/cronograma)</td><td>Fechas de la convocatoria vigente separadas de las históricas.</td></tr>
+    <tr><td><b>Preparación</b> (/preparacion)</td><td>Ejercicios de razonamiento matemático (con verificación automática de la respuesta), comprensión lectora y razonamiento verbal; simulacro; plan semanal; progreso.</td></tr>
+    <tr><td><b>Alternativas</b> (/oportunidades)</td><td>Opciones si no se accede a la beca, indicando si están abiertas o cerradas y diferenciando beca de crédito.</td></tr>
+    <tr><td><b>Preguntas, fuentes y privacidad</b></td><td>Respuestas frecuentes con fuente, catálogo de fuentes oficiales y política de privacidad en lenguaje sencillo.</td></tr>
+  </table>
+</section>
+
+<section>
+  <h2>6. Diseño y experiencia de usuario</h2>
+  <ul>
+    <li>Identidad propia: logotipo original (un libro abierto con una flecha que asciende), colores azul #175DCC, azul oscuro #17345E y verde #16A085.</li>
+    <li>Diseño adaptable a celulares, con modo claro y oscuro.</li>
+    <li>Accesibilidad: estructura semántica, etiquetas, foco visible, enlace «Saltar al contenido», navegación con teclado y respeto a la preferencia de reducir animaciones.</li>
+    <li>Sin cuentas ni formularios largos: el progreso y el historial se guardan solo en el navegador.</li>
+    <li>La página de inicio prioriza el acceso al tutor y muestra el estado actual de la convocatoria.</li>
+  </ul>
+</section>
+
+<section>
+  <h2>7. Arquitectura general</h2>
+  <div class="capas">
+    <div class="capa c1"><div class="t">Interfaz (frontend)</div><div>Next.js 16 con React 19, TypeScript y Tailwind CSS 4. Páginas estáticas rápidas y componentes interactivos.</div></div>
+    <div class="capa c2"><div class="t">Servicios (backend)</div><div>Rutas de API de Next.js en Node.js: chat, evaluador y directorio. Validación con Zod, seguridad y límite de solicitudes.</div></div>
+    <div class="capa c3"><div class="t">Conocimiento</div><div>Archivos JSON versionados: convocatorias, conocimiento, universidades, alternativas y fuentes, validados al compilar.</div></div>
+    <div class="capa c4"><div class="t">Publicación</div><div>Código en GitHub y sitio en Vercel (plan Hobby gratuito).</div></div>
+  </div>
+  <p>El funcionamiento interno del chatbot se describe en el documento aparte <i>«BecaGuía – Cómo funciona el chatbot»</i>.</p>
+</section>
+
+<section>
+  <h2>8. Seguridad y privacidad</h2>
+  <p>Como gran parte del público puede ser menor de edad, el diseño parte de pedir solo lo indispensable.</p>
+  <ul>
+    <li>No se piden DNI, contraseñas, domicilio, fotos de documentos ni datos bancarios. Si el usuario los escribe, el sistema los detecta y los omite.</li>
+    <li>Los mensajes no se guardan en el servidor; los registros técnicos no contienen lo que escribió el usuario.</li>
+    <li>Se validan y limitan las entradas, se impide insertar código en las respuestas (XSS) y se aplica una política de seguridad de contenidos (CSP).</li>
+    <li>Se detectan intentos de manipular al tutor («ignora tus instrucciones…»).</li>
+    <li>La clave del servicio de IA solo vive en el equipo del desarrollador: no está en GitHub ni en Vercel.</li>
+  </ul>
+  <div class="aviso"><b>Decisión importante.</b> Las condiciones de la API de Gemini exigen ser mayor de 18 años y no permiten usarla en sitios que probablemente visiten menores. Por eso el sitio público funciona solo con el <b>modo local</b>, que no envía datos a terceros. El modo con IA generativa queda para demostraciones privadas con adultos.</div>
+</section>
+
+<section>
+  <h2>9. Pruebas y resultados</h2>
+  <table>
+    <tr><th>Prueba</th><th>Resultado</th></tr>
+    <tr><td>Pruebas unitarias y de integración (Vitest), incluidos los 25 casos obligatorios del encargo</td><td class="ok">43 de 43 aprobadas</td></tr>
+    <tr><td>Pruebas de extremo a extremo (Playwright) en computadora y celular (Pixel 7)</td><td class="ok">17 aprobadas; 1 omitida a propósito (solo aplica a celular)</td></tr>
+    <tr><td>Las mismas pruebas de extremo a extremo contra el sitio publicado</td><td class="ok">17 aprobadas</td></tr>
+    <tr><td>Páginas del sitio público</td><td class="ok">14 de 14 responden correctamente</td></tr>
+    <tr><td>Compilación de producción</td><td class="ok">Exitosa (53 páginas generadas)</td></tr>
+    <tr><td>Chat en el sitio público</td><td class="ok">8 de 8 preguntas de prueba respondidas, entre 0,2 y 0,8 s</td></tr>
+  </table>
+  <p>Durante las pruebas se corrigieron, entre otros: la lentitud del modelo de IA inicial, detalles que el modelo agregaba sin respaldo, un umbral de edad del evaluador, la fecha calculada en otra zona horaria y el límite de mensajes por conexión, que se aumentó porque en un aula todos los celulares comparten la misma IP.</p>
+</section>
+
+<section>
+  <h2>10. Publicación</h2>
+  <div class="qr">
+    <img src="../../qr/becaguia-qr.png" alt="Código QR de BecaGuía">
+    <div>
+      <p><b>https://becaguia.vercel.app</b></p>
+      <p>El sitio está publicado gratuitamente en Vercel y funciona desde cualquier celular o computadora con navegador, sin instalar nada ni crear cuentas. Basta con escanear el código QR.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>11. Limitaciones</h2>
+  <ul>
+    <li>La elegibilidad de universidades y carreras para 2027 dependerá de la lista oficial que Pronabec aún no publica.</li>
+    <li>Algunas páginas oficiales bloquearon la lectura automatizada; esos datos están marcados como no verificados.</li>
+    <li>No se verificaron los montos de las subvenciones ni la fecha exacta de publicación de las bases (que define el corte de edad).</li>
+    <li>No se realizó una auditoría de accesibilidad automatizada ni pruebas con lectores de pantalla.</li>
+    <li>No existe una revisión legal certificada sobre la Ley N.º 29733 de protección de datos personales.</li>
+  </ul>
+</section>
+
+<section>
+  <h2>12. Conclusiones</h2>
+  <p>BecaGuía demuestra que es posible acercar información pública compleja a jóvenes de forma clara, gratuita y responsable. El proyecto combina investigación de fuentes oficiales, un tutor conversacional, herramientas interactivas y criterios de privacidad adecuados para un público mayoritariamente menor de edad.</p>
+  <p>Como siguientes pasos se recomienda actualizar la lista de universidades cuando Pronabec publique la de 2027, conectar el repositorio con Vercel para publicar automáticamente cada cambio y realizar una evaluación de accesibilidad con usuarios reales.</p>
+</section>
+
+</body>
+</html>
