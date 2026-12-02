@@ -13,6 +13,12 @@ Fecha de ejecución: 1 de diciembre de 2026 (hora de Lima). Entorno: Windows 11,
 | Compilación | `npm run build` | Exitosa: 53 páginas generadas |
 | Humo con IA real | `npm run smoke` | 8/8 respuestas HTTP 200 (detalle abajo) |
 
+## Sitio publicado (https://becaguia.vercel.app, modo local)
+
+- 14/14 rutas responden 200 sin autenticación.
+- Prueba de humo del chat: 8/8 respuestas en modo local, entre 0,24 y 0,82 s.
+- E2E contra producción (`E2E_BASE_URL=https://becaguia.vercel.app npx playwright test`): 17 aprobadas y 1 omitida a propósito, en escritorio y Pixel 7.
+
 ## Casos obligatorios
 
 | # | Caso | Cómo se probó | Resultado |

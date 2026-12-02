@@ -4,6 +4,8 @@ Tutor virtual gratuito que orienta a jóvenes peruanos sobre **Beca 18** y el ac
 
 > BecaGuía no es Pronabec ni una entidad del Estado, no adjudica becas y su orientación no es oficial.
 
+**Sitio público:** https://becaguia.vercel.app (modo local; código QR en `docs/qr/`).
+
 ## Funcionalidades
 
 - **Tutor virtual** (`/chat`) con dos modos reales:
